@@ -6,14 +6,6 @@
 
 Готовый файл без установки Python можно скачать в разделе [**Releases**](../../releases/latest).
 
-## Скриншоты
-
-<img width="1280" height="688" alt="изображение" src="https://github.com/user-attachments/assets/f655b471-173d-4adb-9b3f-0f34e4ca8cd9" />
-
-<img width="1280" height="688" alt="изображение" src="https://github.com/user-attachments/assets/d4fe583d-e9bc-4ad0-93b8-4ec340386bec" />
-
-<img width="1280" height="688" alt="изображение" src="https://github.com/user-attachments/assets/0c0babfb-58bf-4ff1-b150-9f80e30029f2" />
-
 ## Возможности
 
 - **5 режимов наложения:**
@@ -28,6 +20,14 @@
   - Выбор сторон выноса (**Верх / Низ / Лево / Право**) и настройка толщины линий и размера поля
 - **Удобный просмотр:** плавный зум до `40x` (`Ctrl + Колёсико` к курсору), перетаскивание, переключатель «Фильтр вкл.» для сравнения с оригиналом, режим «Чёткие пиксели» (без размытия для пиксель-арта).
 - **Быстрая работа с файлами:** Drag & Drop в окно, перетаскивание на `.exe`, кнопка «Вставить» (`Ctrl+V`), кнопка «Копировать» (`Ctrl+C`) и сохранение в полном разрешении (с поддержкой прозрачности PNG).
+
+## Скриншоты
+
+<img width="1280" height="688" alt="изображение" src="https://github.com/user-attachments/assets/f655b471-173d-4adb-9b3f-0f34e4ca8cd9" />
+
+<img width="1280" height="688" alt="изображение" src="https://github.com/user-attachments/assets/d4fe583d-e9bc-4ad0-93b8-4ec340386bec" />
+
+<img width="1280" height="688" alt="изображение" src="https://github.com/user-attachments/assets/0c0babfb-58bf-4ff1-b150-9f80e30029f2" />
 
 ## Запуск из исходников
 
