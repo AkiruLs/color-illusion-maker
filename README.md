@@ -2,6 +2,12 @@
 
 Настольное приложение для Windows, которое создаёт оптические цветовые иллюзии на основе теории цвета и цветовой константности (в стиле иллюзий Акиёси Китаоки): на картинке физически нет выбранного цвета (например, красного), но мозг продолжает его видеть.
 
+
+
+## Скриншоты
+
+<img width="1280" height="688" alt="изображение" src="https://github.com/user-attachments/assets/f655b471-173d-4adb-9b3f-0f34e4ca8cd9" /><img width="1280" height="688" alt="изображение" src="https://github.com/user-attachments/assets/d4fe583d-e9bc-4ad0-93b8-4ec340386bec" /><img width="1280" height="688" alt="изображение" src="https://github.com/user-attachments/assets/0c0babfb-58bf-4ff1-b150-9f80e30029f2" />
+
 ## Возможности
 
 - **5 режимов наложения:**
